@@ -1,6 +1,6 @@
 Name:       libtiff
 Summary:    Library of functions for manipulating TIFF format image files
-Version:    4.7.1
+Version:    4.7.2
 Release:    1
 License:    libtiff
 URL:        https://github.com/sailfishos/libtiff
